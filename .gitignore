@@ -1,0 +1,9 @@
+# Files that make creates
+*.o
+*.elf
+/*.prx
+/PSP_EBOOT.*
+/PARAM.SFO
+
+# Files that Windows adds
+*:Zone.Identifier
